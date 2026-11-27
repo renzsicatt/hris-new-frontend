@@ -238,7 +238,7 @@ export const PersonnelModule: React.FC<PersonnelModuleProps> = ({
               header: 'Name',
               render: (r) => (
                 <div className="flex items-center gap-2.5">
-                  <div className="h-8 w-8 rounded-lg bg-teal-50 border border-teal-200/70 overflow-hidden flex items-center justify-center text-[11px] font-bold text-teal-700 shrink-0">
+                  <div className="h-8 w-8 rounded-lg bg-blue-50 border border-blue-200/70 overflow-hidden flex items-center justify-center text-[11px] font-bold text-blue-700 shrink-0">
                     {r.avatar_path ? (
                       <img src={r.avatar_path} alt={r.surname} className="h-full w-full object-cover" />
                     ) : (
@@ -328,5 +328,5 @@ export const PersonnelModule: React.FC<PersonnelModuleProps> = ({
         onClose={() => setPrintProfile(null)}
       />
     </div>
-  );
+      );
 };

@@ -36,9 +36,9 @@ export function EditableSubTable<T extends { id: number }>({
         <div>
           <div className="flex items-center gap-2">
             <h4 className="text-xs font-bold uppercase tracking-wider text-zinc-800">{title}</h4>
-            <span className="inline-flex items-center justify-center rounded-full bg-teal-50 px-2 py-0.5 text-[11px] font-bold text-teal-700 border border-teal-200/70">
-              {rows.length}
-            </span>
+              <span className="inline-flex items-center justify-center rounded-full bg-blue-50 px-2 py-0.5 text-[11px] font-bold text-blue-700 border border-blue-200/70">
+                {rows.length}
+              </span>
           </div>
           {subtitle && <p className="text-[11px] text-zinc-500 mt-0.5">{subtitle}</p>}
         </div>
@@ -101,4 +101,4 @@ export function EditableSubTable<T extends { id: number }>({
 }
 
 export const cellInputClass =
-  'w-full rounded-md border border-zinc-200 bg-white px-2.5 py-1.5 text-xs text-zinc-900 placeholder:text-zinc-400 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-500/15';
+'w-full rounded-md border border-slate-200 bg-white px-2.5 py-1.5 text-xs text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500/15';

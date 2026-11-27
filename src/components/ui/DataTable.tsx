@@ -55,7 +55,7 @@ export function DataTable<T extends { id: number }>({
                   setPage(1);
                 }}
                 placeholder={searchPlaceholder}
-                className="w-full rounded-lg border border-zinc-200 bg-zinc-50/70 py-2 pl-9 pr-3 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-teal-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-teal-500/15 transition-all"
+                className="w-full rounded-lg border border-slate-200 bg-slate-50/70 py-2 pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/15 transition-all"
               />
             </div>
           ) : (
@@ -65,31 +65,29 @@ export function DataTable<T extends { id: number }>({
         </div>
       )}
 
-      <div className="overflow-x-auto rounded-xl border border-zinc-200/80 bg-white">
-        <table className="w-full border-collapse text-left text-sm">
-          <thead>
-            <tr className="border-b border-zinc-200/80 bg-zinc-50/90">
-              {columns.map((col) => (
-                <th
-                  key={col.key}
-                  className={`px-4 py-2.5 text-[11px] font-semibold uppercase tracking-wider text-zinc-500 ${
-                    col.align === 'center'
-                      ? 'text-center'
-                      : col.align === 'right'
-                        ? 'text-right'
-                        : 'text-left'
-                  }`}
+        <div className="overflow-x-auto rounded-xl border border-slate-200/80 bg-white">
+          <table className="w-full border-collapse text-left text-sm">
+            <thead>
+                <tr className="border-b border-slate-200/80 bg-slate-50/90">
+                  {columns.map((col) => (
+                    <th
+                      key={col.key}
+                            ? 'text-center'
+                            : col.align === 'right'
+                              ? 'text-right'
+                              : 'text-left'
+                          }`}
                 >
                   {col.header}
                 </th>
               ))}
             </tr>
           </thead>
-          <tbody className="divide-y divide-zinc-100">
+          <tbody className="divide-y divide-slate-100">
             {paginated.length === 0 ? (
               <tr>
                 <td colSpan={columns.length} className="px-4 py-12 text-center">
-                  <div className="flex flex-col items-center gap-2 text-zinc-400">
+                  <div className="flex flex-col items-center gap-2 text-slate-400">
                     <Inbox className="h-6 w-6 stroke-[1.5]" />
                     <span className="text-xs font-medium">{emptyMessage}</span>
                   </div>
@@ -97,16 +95,16 @@ export function DataTable<T extends { id: number }>({
               </tr>
             ) : (
               paginated.map((row) => (
-                <tr key={row.id} className="transition-colors hover:bg-zinc-50/80">
+                <tr key={row.id} className="transition-colors hover:bg-blue-50/35">
                   {columns.map((col) => (
                     <td
                       key={col.key}
                       className={`px-4 py-3 align-middle text-zinc-700 ${
                         col.align === 'center'
-                          ? 'text-center'
-                          : col.align === 'right'
-                            ? 'text-right'
-                            : 'text-left'
+                        ? 'text-center'
+                        : col.align === 'right'
+                          ? 'text-right'
+                          : 'text-left'
                       }`}
                     >
                       {col.render(row)}

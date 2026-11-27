@@ -78,11 +78,10 @@ export const SystemModals: React.FC<SystemModalsProps> = ({
                 key={item.key}
                 type="button"
                 onClick={() => setBasicTab(item.key)}
-                className={`w-full rounded-lg px-3 py-2 text-left text-xs font-semibold transition-all ${
-                  basicTab === item.key
+                className={`w-full rounded-lg px-3 py-2 text-left text-xs font-semibold transition-all ${basicTab === item.key
                     ? 'bg-zinc-900 text-white shadow-sm'
                     : 'text-zinc-600 hover:bg-zinc-200/60 hover:text-zinc-900'
-                }`}
+                  }`}
               >
                 {item.label}
               </button>
@@ -261,14 +260,13 @@ export const SystemModals: React.FC<SystemModalsProps> = ({
                     <button
                       type="button"
                       onClick={() => onToggleUserModule(selectedUser.id, r.routeKey)}
-                      className={`inline-flex h-5 w-9 items-center rounded-full p-0.5 transition-colors ${
-                        allowed ? 'bg-teal-600' : 'bg-zinc-300'
+                        allowed ? 'bg-blue-600' : 'bg-slate-300'
                       }`}
                     >
                       <span
-                        className={`h-4 w-4 rounded-full bg-white shadow transition-transform ${
-                          allowed ? 'translate-x-4' : 'translate-x-0'
-                        }`}
+                        className={`h - 4 w - 4 rounded - full bg - white shadow transition - transform ${
+                allowed? 'translate-x-4': 'translate-x-0'
+              }`}
                       />
                     </button>
                   );

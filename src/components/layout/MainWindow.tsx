@@ -28,31 +28,31 @@ export const MainWindow: React.FC<MainWindowProps> = ({
   const [collapsed, setCollapsed] = useState(false);
 
   return (
-    <div className="flex h-screen w-screen overflow-hidden bg-zinc-50 text-zinc-900">
-      <Sidebar
-        fullName={userFullName}
-        position={userPosition}
-        activeRoute={activeRoute}
-        onSelectRoute={onSelectRoute}
-        collapsed={collapsed}
-        onToggleCollapse={() => setCollapsed((prev) => !prev)}
-      />
-
-      <div className="flex flex-1 flex-col min-w-0 overflow-hidden">
-        <TopBar
-          params={params}
-          username={username}
+      <div className="flex h-screen w-screen overflow-hidden bg-[#F4F7FB] text-slate-900">
+        <Sidebar
+          fullName={userFullName}
+          position={userPosition}
           activeRoute={activeRoute}
           onSelectRoute={onSelectRoute}
-          onOpenDialog={onOpenDialog}
+          collapsed={collapsed}
+          onToggleCollapse={() => setCollapsed((prev) => !prev)}
         />
 
-        <main className="flex-1 overflow-y-auto px-5 py-6 sm:px-8">
-          <div className="mx-auto max-w-[1400px]">{children}</div>
-        </main>
+        <div className="flex flex-1 flex-col min-w-0 overflow-hidden">
+          <TopBar
+            params={params}
+            username={username}
+            activeRoute={activeRoute}
+            onSelectRoute={onSelectRoute}
+            onOpenDialog={onOpenDialog}
+          />
 
-        <BottomStatusBar params={params} />
+          <main className="flex-1 overflow-y-auto px-5 py-6 sm:px-8">
+            <div className="mx-auto max-w-[1400px]">{children}</div>
+          </main>
+
+          <BottomStatusBar params={params} />
+        </div>
       </div>
-    </div>
-  );
+      );
 };

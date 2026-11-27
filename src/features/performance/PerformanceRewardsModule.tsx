@@ -194,21 +194,21 @@ export const PerformanceRewardsModule: React.FC<PerformanceRewardsModuleProps> =
             key={tile.id}
             type="button"
             onClick={() => window.print()}
-            className="group flex flex-col justify-between rounded-2xl border border-zinc-200/80 bg-white p-5 text-left shadow-card transition-all hover:border-teal-600/50 hover:shadow-md"
+            className="group flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-white p-5 text-left shadow-card transition-all hover:border-blue-600/50 hover:shadow-md"
           >
             <div className="flex items-center justify-between w-full">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-zinc-100 text-zinc-700 group-hover:bg-teal-600 group-hover:text-white transition-colors">
-                <FileSpreadsheet className="h-5 w-5" />
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-[#0E4194] group-hover:bg-[#0E4194] group-hover:text-white transition-colors">
+                  <FileSpreadsheet className="h-5 w-5" />
+                </div>
+                <ArrowUpRight className="h-4 w-4 text-slate-300 group-hover:text-blue-600" />
               </div>
-              <ArrowUpRight className="h-4 w-4 text-zinc-300 group-hover:text-teal-600" />
-            </div>
-            <div className="mt-5">
-              <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-teal-700">
-                {tile.code}
-              </span>
-              <h4 className="mt-1 text-sm font-bold text-zinc-900">{tile.label}</h4>
-              <p className="mt-1 text-xs text-zinc-500 leading-relaxed">{tile.desc}</p>
-            </div>
+              <div className="mt-5">
+                  <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-blue-700">
+                    {tile.code}
+                  </span>
+                  <h4 className="mt-1 text-sm font-bold text-zinc-900">{tile.label}</h4>
+                  <p className="mt-1 text-xs text-zinc-500 leading-relaxed">{tile.desc}</p>
+              </div>
           </button>
         ))}
       </div>

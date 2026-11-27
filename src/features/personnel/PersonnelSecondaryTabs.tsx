@@ -254,7 +254,7 @@ export const PersonnelSecondaryTabs: React.FC<PersonnelSecondaryTabsProps> = ({
                         next[idx] = { ...sec, is_checked: e.target.checked };
                         setGad({ group_sectors: next });
                       }}
-                      className="h-4 w-4 rounded border-zinc-300 text-teal-600 focus:ring-teal-500"
+                      className="h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500"
                     />
                   </td>
                   <td className="px-4 py-2 font-semibold text-zinc-800">{sec.sector}</td>
@@ -700,25 +700,25 @@ export const PersonnelSecondaryTabs: React.FC<PersonnelSecondaryTabsProps> = ({
           },
           ...(includeStatus
             ? [
-                {
-                  key: 'status',
-                  header: 'Status',
-                  minWidth: '130px',
-                  render: (row: EmployeeCaseRow, idx: number) => (
-                    <input
-                      type="text"
-                      value={row.status}
-                      placeholder="Status"
-                      onChange={(e) => {
-                        const next = [...draft[field]];
-                        next[idx] = { ...row, status: e.target.value };
-                        updateCaseList(field, next);
-                      }}
-                      className={cellInputClass}
-                    />
-                  ),
-                },
-              ]
+              {
+                key: 'status',
+                header: 'Status',
+                minWidth: '130px',
+                render: (row: EmployeeCaseRow, idx: number) => (
+                  <input
+                    type="text"
+                    value={row.status}
+                    placeholder="Status"
+                    onChange={(e) => {
+                      const next = [...draft[field]];
+                      next[idx] = { ...row, status: e.target.value };
+                      updateCaseList(field, next);
+                    }}
+                    className={cellInputClass}
+                  />
+                ),
+              },
+            ]
             : []),
         ]}
       />
@@ -981,7 +981,7 @@ export const PersonnelSecondaryTabs: React.FC<PersonnelSecondaryTabsProps> = ({
               draft.documents.map((doc, idx) => (
                 <tr key={doc.id ?? idx} className="hover:bg-zinc-50/60">
                   <td className="px-4 py-2.5 font-semibold text-zinc-900 flex items-center gap-2">
-                    <FileUp className="h-3.5 w-3.5 text-teal-600" />
+                    <FileUp className="h-3.5 w-3.5 text-blue-600" />
                     {doc.document_name}
                   </td>
                   <td className="px-4 py-2.5 font-mono text-zinc-500">
@@ -1035,7 +1035,7 @@ export const PersonnelSecondaryTabs: React.FC<PersonnelSecondaryTabsProps> = ({
         <div className="px-4 py-3 bg-zinc-50 border-b border-zinc-200 flex items-center justify-between">
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wider text-zinc-800 flex items-center gap-1.5">
-              <CheckSquare className="h-3.5 w-3.5 text-teal-600" />
+              <CheckSquare className="h-3.5 w-3.5 text-blue-600" />
               Qualified Plantilla Positions (`dgQualifiedPosition`)
             </h4>
             <p className="text-[11px] text-zinc-500">
@@ -1069,7 +1069,7 @@ export const PersonnelSecondaryTabs: React.FC<PersonnelSecondaryTabsProps> = ({
                         next[idx] = { ...qp, is_qualified: e.target.checked };
                         setDraft({ ...draft, qualified_positions: next });
                       }}
-                      className="h-4 w-4 rounded border-zinc-300 text-teal-600 focus:ring-teal-500"
+                      className="h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500"
                     />
                   </td>
                   <td className="px-4 py-2 font-semibold text-zinc-800">{qp.position_title}</td>

@@ -149,18 +149,18 @@ export const UploadDocumentModal: React.FC<UploadDocumentModalProps> = ({
             />
           ) : origFileName || filePath ? (
             <div className="space-y-2">
-              <div className="mx-auto h-12 w-12 rounded-xl bg-teal-50 border border-teal-200 flex items-center justify-center text-teal-700">
-                <FileText className="h-6 w-6" />
+                <div className="mx-auto h-12 w-12 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-700">
+                  <FileText className="h-6 w-6" />
+                </div>
+                <p className="text-xs font-bold text-zinc-800">{origFileName || docName}</p>
+                <p className="text-[11px] font-mono text-zinc-500">{filePath}</p>
               </div>
-              <p className="text-xs font-bold text-zinc-800">{origFileName || docName}</p>
-              <p className="text-[11px] font-mono text-zinc-500">{filePath}</p>
-            </div>
-          ) : (
-            <p className="text-xs text-zinc-400">
-              No image or document selected yet. Click &ldquo;Select Image / File&rdquo; above.
-            </p>
+              ) : (
+              <p className="text-xs text-zinc-400">
+                No image or document selected yet. Click &ldquo;Select Image / File&rdquo; above.
+              </p>
           )}
-        </div>
+            </div>
       </div>
     </Modal>
   );

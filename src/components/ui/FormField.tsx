@@ -30,11 +30,10 @@ export const FormField: React.FC<FormFieldProps> = ({
   helperText,
   className = '',
 }) => {
-  const baseControlClasses = `w-full rounded-lg px-3 py-2 text-sm transition-all focus:outline-none ${
-    editable
-      ? 'border border-zinc-300 bg-white text-zinc-900 placeholder:text-zinc-400 focus:border-teal-600 focus:ring-3 focus:ring-teal-500/15'
-      : 'border border-zinc-200/80 bg-zinc-50 text-zinc-600 cursor-default'
-  }`;
+  const baseControlClasses = `w-full rounded-lg px-3 py-2 text-sm transition-all focus:outline-none ${editable
+        ? 'border border-slate-300 bg-white text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:ring-3 focus:ring-blue-500/15'
+        : 'border border-slate-200/80 bg-slate-50 text-slate-600 cursor-default'
+    }`;
 
   return (
     <div className={`flex flex-col ${className}`}>

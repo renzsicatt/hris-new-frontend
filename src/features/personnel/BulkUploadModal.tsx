@@ -131,7 +131,7 @@ export const BulkUploadModal: React.FC<BulkUploadModalProps> = ({ open, onClose,
       <div className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-zinc-50 p-3.5 border border-zinc-200/80">
           <div className="flex items-center gap-2.5">
-            <FileSpreadsheet className="h-5 w-5 text-teal-600" />
+            <FileSpreadsheet className="h-5 w-5 text-blue-600" />
             <div>
               <p className="text-xs font-bold text-zinc-800">CSV / JSON Multi-Record Batch Import</p>
               <p className="text-[11px] text-zinc-500">
@@ -155,7 +155,7 @@ export const BulkUploadModal: React.FC<BulkUploadModalProps> = ({ open, onClose,
           <button
             type="button"
             onClick={() => fileRef.current?.click()}
-            className="w-full rounded-xl border-2 border-dashed border-zinc-300 hover:border-teal-500 bg-white px-4 py-6 text-center transition-colors"
+            className="w-full rounded-xl border-2 border-dashed border-slate-300 hover:border-blue-500 bg-white px-4 py-6 text-center transition-colors"
           >
             <Upload className="h-6 w-6 text-zinc-400 mx-auto mb-1.5" />
             <p className="text-xs font-bold text-zinc-800">
@@ -173,7 +173,7 @@ export const BulkUploadModal: React.FC<BulkUploadModalProps> = ({ open, onClose,
           <div className="space-y-1.5">
             <div className="h-2 w-full rounded-full bg-zinc-100 overflow-hidden">
               <div
-                className="h-full bg-teal-600 transition-all duration-300"
+                className="h-full bg-blue-600 transition-all duration-300"
                 style={{ width: `${progress}%` }}
               />
             </div>
@@ -204,7 +204,7 @@ export const BulkUploadModal: React.FC<BulkUploadModalProps> = ({ open, onClose,
               <tbody className="divide-y divide-zinc-100">
                 {parsedRows.slice(0, 15).map((r, idx) => (
                   <tr key={idx}>
-                    <td className="px-3 py-1.5 font-mono font-semibold text-teal-700">{r.employee_no}</td>
+                    <td className="px-3 py-1.5 font-mono font-semibold text-blue-700">{r.employee_no}</td>
                     <td className="px-3 py-1.5 font-semibold text-zinc-800">{r.surname}</td>
                     <td className="px-3 py-1.5 text-zinc-700">{r.first_name}</td>
                     <td className="px-3 py-1.5 text-zinc-600">{r.sex}</td>

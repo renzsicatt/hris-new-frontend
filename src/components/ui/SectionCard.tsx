@@ -17,16 +17,16 @@ export const SectionCard: React.FC<SectionCardProps> = ({
 }) => {
   return (
     <div
-      className={`rounded-2xl bg-white border border-zinc-200/80 shadow-card flex flex-col ${className}`}
+      className={`rounded-2xl bg-white border border-slate-200/80 shadow-card flex flex-col ${className}`}
     >
-      <div className="flex flex-wrap items-center justify-between gap-2 px-5 py-4 border-b border-zinc-100">
-        <div>
-          <h3 className="text-sm font-bold text-zinc-900">{title}</h3>
-          {subtitle && <p className="text-xs text-zinc-500 mt-0.5">{subtitle}</p>}
+        <div className="flex flex-wrap items-center justify-between gap-2 px-5 py-4 border-b border-slate-100">
+          <div>
+            <h3 className="text-sm font-bold text-slate-900">{title}</h3>
+            {subtitle && <p className="text-xs text-slate-500 mt-0.5">{subtitle}</p>}
+          </div>
+          {headerRight && <div>{headerRight}</div>}
         </div>
-        {headerRight && <div>{headerRight}</div>}
+        <div className="p-5 flex-1">{children}</div>
       </div>
-      <div className="p-5 flex-1">{children}</div>
-    </div>
-  );
+      );
 };
